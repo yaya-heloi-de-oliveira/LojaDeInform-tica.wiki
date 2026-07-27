@@ -31,7 +31,7 @@
   - Informa produtos com o estoque baixo.
 
  > Controle de acesso - Logins: 
-  - Funcionários, administradores e fornecedores realizaram login utilizando senha e usuário;
+  - Funcionários, administradores e fornecedores realizam login utilizando senha e usuário;
   - Impedir o acesso quando as credenciais estiverem inválidas;
   - Cadastros de funcionários;
   - Cadastros de administradores;
