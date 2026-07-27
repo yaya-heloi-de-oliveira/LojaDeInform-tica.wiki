@@ -16,5 +16,5 @@
    - Um dos principais atores desse sistema seriam pessoas que tenham uma ou mais lojas de venda de itens de informática de médio a grande porte, pois a base do sistema é a organização de itens no estoque. 
    
 [segundo passo](https://github.com/yaya-heloi-de-oliveira/LojaDeInform-tica/wiki/In%C3%ADcio-%E2%80%90-Segundo-Passo)
-Isso foi feito no dia 27/07/2026.
-Arquivo sujeito a mudanças.
+- Isso foi feito no dia 27/07/2026.
+- Arquivo sujeito a mudanças.
