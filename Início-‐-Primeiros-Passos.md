@@ -12,10 +12,9 @@
    - O objetivo desse sistema é facilitar a organização dos itens de uma loja de informática ou seja, caso o estoque tenha uma falta de itens seja ela moderada, mínima ou a ponto de vendas, nosso sistema utilizara dessa informação para informar ao administrador essa dor, fazendo o mesmo suprir o estoque que falta ou não comprar de um item especifico para não ultrapassar a quantidade máxima de itens.   
  - Breve descrição;
    - É um sistema em C# com Banco de Dados integrado que organizará os produtos disponíveis no estoque da loja, ou seja ele ira informar o funcionário da área sobre o estoque diariamente ou a cada 10 horas, se estiver em falta ou não o servente será avisado
- - Requisitos não funcionais;
-   - wjd
- - Requisitos Funcionais;
-   - fsddfg
+   
+
+
 
 
 Isso foi feito no dia 27/07/2026.
