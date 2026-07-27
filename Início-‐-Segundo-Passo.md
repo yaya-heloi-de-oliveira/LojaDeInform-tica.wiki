@@ -1,5 +1,7 @@
  # Requisitos Funcionais e Não Funcionais:
 
+ ## -> Categoria  Requisitos Funcionais:
+
  Nessa etapa separamos detalhadamente os tipos de requisitos a seguir:
 
  -> Categoria  Requisitos Funcionais:
