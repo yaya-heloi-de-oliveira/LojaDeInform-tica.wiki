@@ -2,9 +2,15 @@
 
  Nessa etapa separamos detalhadamente os tipos de requisitos a seguir:
 
- - Funcionais
- 
- - Não Funcionais
+ > Categoria  Requisitos Funcionais:
+
+  > Permissões do Sistema: Cadastro de produtos e categorias:
+    -*  Editar as informações de um produto ou categoria.
+    -* Excluir produtos ou categorias.
+    -* Consultar produtos por nome, código ou categoria.
+    -* Associar cada produto a uma categoria.
+    -* Associar cada produto a um fornecedor.
+
 
 
   
