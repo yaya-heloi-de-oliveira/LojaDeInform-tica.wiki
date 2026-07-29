@@ -48,6 +48,12 @@
    3.  Fornecedor:
     - Poderá consultar apenas os produtos vinculados ao seu cadastro e atualizar seus próprios dados.
 
+ ## -> Categoria  Requisitos Não Funcionais:
+
+
+
+
+
 
 Isso foi feito no dia 27/07/2026.
 Arquivo sujeito a mudanças
