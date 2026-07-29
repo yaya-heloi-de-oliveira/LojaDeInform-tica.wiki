@@ -13,7 +13,7 @@
  - Breve descrição;
    - É um sistema em C# com Banco de Dados integrado que organizará os produtos disponíveis no estoque da loja, ou seja ele ira informar o funcionário da área sobre o estoque diariamente, se estiver em falta ou não o funcionário será avisado
  -  Identificação dos principais usuários (atores) do sistema;
-   - Um dos principais atores desse sistema seriam administradores, funcionário e fornecedores. 
+    - Um dos principais atores desse sistema seriam administradores, funcionário e fornecedores. 
    
 [segundo passo](https://github.com/yaya-heloi-de-oliveira/LojaDeInform-tica/wiki/In%C3%ADcio-%E2%80%90-Segundo-Passo)
 - Ultima atualização: 27/07/2026.
