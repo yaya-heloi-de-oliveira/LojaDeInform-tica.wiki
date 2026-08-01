@@ -24,6 +24,6 @@ assim que finalizado iremos criar até o fim dessa jornada nosso próprio app fi
  ## Principais usuários (atores) do sistema:
     - Um dos principais atores desse sistema seriam administradores, funcionário e fornecedores. 
    
-[segundo passo](https://github.com/yaya-heloi-de-oliveira/LojaDeInform-tica/wiki/In%C3%ADcio-%E2%80%90-Segundo-Passo)
+
 - Ultima atualização: 01/08/2026.
 - Arquivo sujeito a mudanças.
