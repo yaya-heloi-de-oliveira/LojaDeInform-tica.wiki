@@ -7,13 +7,13 @@
  # Categorias de Requisitos Funcionais:
 
  ## Permissões do Sistema: 
-  - O sistema LojEc permite o gerenciamento completo dos produtos e categorias da loja de informática, oferecendo recursos para manter o estoque organizado e atualizado.
+  - O sistema LojEtec permite o gerenciamento completo dos produtos e categorias da loja de informática, oferecendo recursos para manter o estoque organizado e atualizado.
   - É possível realizar o cadastro de produtos e categorias, registrando todas as informações necessárias para o controle do estoque. O sistema também permite a edição desses registros, possibilitando a atualização de dados como nome, descrição, preço, quantidade e demais informações sempre que necessário. Além disso, o sistema oferece a funcionalidade de exclusão de produtos e categorias, permitindo remover registros que não serão mais utilizados, mantendo o banco de dados organizado.
   - Para facilitar a localização dos itens cadastrados, o sistema disponibiliza a consulta de produtos por nome, código ou categoria, tornando a busca rápida e eficiente.
   - Cada produto pode ser associado a uma categoria, facilitando sua organização e classificação no estoque, além de ser vinculado a um fornecedor, permitindo identificar sua origem e auxiliar no controle de reposição e compras.
 
  ## Gerenciamento do Estoque: 
-  - O sistema LojEc permite o gerenciamento completo do estoque da loja de informática, registrando todas as movimentações de entrada e saída de produtos.
+  - O sistema LojEtec permite o gerenciamento completo do estoque da loja de informática, registrando todas as movimentações de entrada e saída de produtos.
   - A cada movimentação realizada, a quantidade disponível é atualizada automaticamente, garantindo que as informações permaneçam corretas. Além disso, o sistema impede a retirada de produtos quando a quantidade em estoque for insuficiente, evitando inconsistências no controle. 
   - Também disponibiliza a funcionalidade de solicitação de compras, auxiliando na reposição de itens quando necessário.
 
@@ -29,7 +29,7 @@
   - O acesso é bloqueado quando as credenciais informadas são inválidas. Além disso, o sistema permite o **cadastro de funcionários e administradores**, a **edição das informações dos usuários** e a **ativação ou desativação de contas**, garantindo maior controle sobre os acessos ao sistema.
  
  ## Controle de acesso - Permissões:
-  - O sistema LojEc possui um controle de acesso baseado em níveis de permissão, garantindo que cada usuário tenha acesso apenas às funcionalidades correspondentes ao seu perfil. O sistema é dividido em três níveis de acesso: **Funcionário, Administrador e Fornecedor, proporcionando maior segurança e organização na utilização do sistema**.
+  - O sistema LojEtec possui um controle de acesso baseado em níveis de permissão, garantindo que cada usuário tenha acesso apenas às funcionalidades correspondentes ao seu perfil. O sistema é dividido em três níveis de acesso: **Funcionário, Administrador e Fornecedor, proporcionando maior segurança e organização na utilização do sistema**.
 
  - O perfil Funcionário possui acesso às funcionalidades relacionadas às operações diárias do estoque. Esse usuário pode consultar produtos, registrar entradas e saídas de mercadorias e visualizar os relatórios disponíveis, contribuindo para o controle e acompanhamento das movimentações do estoque. No entanto, não possui permissão para alterar cadastros de produtos ou gerenciar usuários.
 
