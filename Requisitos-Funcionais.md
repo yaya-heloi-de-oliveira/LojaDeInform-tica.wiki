@@ -17,7 +17,7 @@
   - A cada movimentação realizada, a quantidade disponível é atualizada automaticamente, garantindo que as informações permaneçam corretas. Além disso, o sistema impede a retirada de produtos quando a quantidade em estoque for insuficiente, evitando inconsistências no controle. 
   - Também disponibiliza a funcionalidade de solicitação de compras, auxiliando na reposição de itens quando necessário.
 
- ## : 
+ ## Fornecedores: 
   - O sistema possibilita o cadastro de fornecedores, armazenando as informações necessárias para sua identificação e contato.
   - Permite a edição dos dados cadastrados, garantindo que as informações permaneçam atualizadas, além da exclusão de fornecedores que não possuam mais vínculo com a empresa.
 
