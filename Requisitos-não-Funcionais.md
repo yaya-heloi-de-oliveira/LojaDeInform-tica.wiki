@@ -25,4 +25,4 @@
 
 
 
-Isso foi feito no dia 01/08/2026. Arquivo sujeito a mudanças
+Atualizado dia 01/08/2026. Arquivo sujeito a mudanças
