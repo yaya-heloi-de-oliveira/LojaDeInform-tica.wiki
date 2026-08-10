@@ -1,6 +1,6 @@
 # LojEtec
- - clique para ir para o começo de nosso projeto.
- - feito com amor maria e yasmin 
+ - clique para ir para conhecer nosso projeto.
+ - feito com amor Maria e Yasmin 
 
 ## Índice
 
