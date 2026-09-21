@@ -28,4 +28,12 @@
  - funcionalidades muito avançadas que ainda não conseguimos desenvolver (exemplo real: aumentar e diminuir textos).
 
 
+# Temos: 
+
+  - tela de login,
+  - telas de funcionário,
+  - quase todas telas de adm,
+  - telas de fornecedor.
+
+
     
