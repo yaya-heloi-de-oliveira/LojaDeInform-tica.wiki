@@ -1,6 +1,6 @@
 # Atualização do Banco de Dados
 
-  No esquema a baixo podemos ver 3 tabela principais, produtos, funcionários e fornecedores.
+  No esquema a baixo podemos ver as nossas três tabelas principais, produtos, funcionários e fornecedores.
    
 <img width="1104" height="85" alt="image" src="https://github.com/user-attachments/assets/1a09aff5-fb03-4884-8bda-b602485fc163" />
 
@@ -13,3 +13,19 @@
 
 ### Tabela PRODUTOS:
 <img width="751" height="203" alt="image" src="https://github.com/user-attachments/assets/46f68431-9853-468c-9bab-d1c2ea0014d1" />
+
+
+---
+
+# Nossa aplicação:
+
+  nesse trabalho percebemos que o Visual Studio limitou nossas ideias iniciais, 
+   então tivemos que nos adaptar ou abandonar essas ideias, como:
+
+ - cores de fundo,
+ - background de caixas de textos,
+ - faixa preta do lado ()
+ - funcionalidades muito avançadas que ainda não conseguimos desenvolver (exemplo real: aumentar e diminuir textos).
+
+
+    
