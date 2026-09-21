@@ -25,15 +25,15 @@
  - cores de fundo,
  - background de caixas de textos,
  - faixa preta do lado (border)
- - funcionalidades muito avançadas que ainda não conseguimos desenvolver (exemplo real: aumentar e diminuir textos).
+ - funcionalidades muito avançadas que ainda não conseguimos desenvolver (exemplo real: aumentar e diminuir textos e os relatórios em adm).
 
 
 # Temos: 
 
   - tela de login,
-  - telas de funcionário,
+  - telas de funcionário (produtos, categorias, estoque, configuração),
   - quase todas telas de adm, não temos todas as telas ainda, pois focamos no essencial, já que na maioria das telas que não estão temos em funcionário e fornecedor,
-  - telas de fornecedor.
+  - telas de fornecedor (produtos e negociações).
 
 
     
