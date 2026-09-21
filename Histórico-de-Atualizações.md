@@ -32,7 +32,7 @@
 
   - tela de login,
   - telas de funcionário,
-  - quase todas telas de adm,
+  - quase todas telas de adm, não temos todas as telas ainda, pois focamos no essencial, já que na maioria das telas que não estão temos em funcionário e fornecedor,
   - telas de fornecedor.
 
 
