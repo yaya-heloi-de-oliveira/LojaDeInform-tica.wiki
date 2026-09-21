@@ -5,3 +5,7 @@
 
 - Itens terá: Nome, produto, quantidade, status.
  - Empresas terá: Empresa, email, código, status.
+
+
+# Novas funcionalidades na aplicação
+ - ver por categoria em vendas no ADM
