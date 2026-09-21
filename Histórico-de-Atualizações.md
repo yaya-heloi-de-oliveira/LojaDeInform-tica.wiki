@@ -24,7 +24,7 @@
 
  - cores de fundo,
  - background de caixas de textos,
- - faixa preta do lado ()
+ - faixa preta do lado (border)
  - funcionalidades muito avançadas que ainda não conseguimos desenvolver (exemplo real: aumentar e diminuir textos).
 
 
