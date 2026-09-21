@@ -19,3 +19,5 @@
 - [Manual do Usuário](Manual-do-Usuário)
 
 - [Histórico de Alterações](Histórico-de-Alterações)
+
+- [Histórico de Atualizações](Histórico-de-Atualizações)
