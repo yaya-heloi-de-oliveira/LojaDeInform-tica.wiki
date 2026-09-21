@@ -21,3 +21,5 @@
 - [Histórico de Alterações](Histórico-de-Alterações)
 
 - [Histórico de Atualizações](Histórico-de-Atualizações)
+
+- [Próximas Atualizações](Próximas-Atualizações)
