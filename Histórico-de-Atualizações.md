@@ -36,4 +36,62 @@
   - telas de fornecedor (produtos e negociações).
 
 
+# Atualizações recentes(atuais):
+
+Nesta atualização, o LojEtec passou por melhorias estruturais e funcionais, ampliando a integração entre a aplicação e o banco de dados.
+
+## Banco de dados
+
+- Implementação de chaves primárias e estrangeiras.
+- Relacionamento entre tabelas.
+- Criação de tabelas para gerenciamento de empresas.
+- Implementação de vínculos entre fornecedores e empresas.
+- Criação de catálogo individual de produtos dos fornecedores.
+- Estruturação do armazenamento de propostas de negociação.
+
+## Aplicação
+
+- Integração das telas com o banco de dados.
+- Correção de erros de programação.
+- Aprimoramento do sistema de login.
+- Separação das operações de cadastro, edição e exclusão.
+- Implementação de consultas SQL parametrizadas.
+- Melhoria na validação dos campos.
+- Aprimoramento dos filtros de pesquisa.
+
+## Administrador
+
+- Gerenciamento de produtos, funcionários e fornecedores.
+- Cadastro de empresas.
+- Aprovação e recusa de solicitações de vínculos empresariais.
+- Painel de indicadores de estoque.
+- Geração e exportação de relatórios.
+
+## Fornecedor
+
+- Cadastro, edição e exclusão de produtos próprios.
+- Consulta de empresas cadastradas.
+- Solicitação de vínculos empresariais.
+- Consulta das empresas vinculadas.
+- Envio e acompanhamento de propostas de negociação.
+
+## Relatórios
+
+- Quantidade de produtos cadastrados.
+- Quantidade total de unidades em estoque.
+- Valor financeiro do estoque.
+- Identificação de produtos indisponíveis.
+- Filtros de disponibilidade.
+- Exportação em CSV.
+- Implementação da exportação em PDF.
+
+## Identidade visual
+
+A identidade visual original do projeto foi preservada, mantendo as cores, imagens e a estrutura das interfaces Windows Forms.
+
+## Status
+
+O projeto encontra-se em desenvolvimento contínuo, com melhorias na integração, estabilidade e funcionalidades.
+
+
     
