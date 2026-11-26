@@ -1,4 +1,4 @@
-# Próximas Atualizações
+# Próximas Atualizações --- Já temos uma versão beta (esta em avaliações e teste)
 
 ## Funcionalidades planejadas
 
